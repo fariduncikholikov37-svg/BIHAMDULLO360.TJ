@@ -1,0 +1,416 @@
+{
+    "users": {
+        "google_user": {
+            "name": "Корбари Google",
+            "role": "Хонанда",
+            "pin": "123"
+        },
+        "Bihamdullo": {
+            "name": "Boboev",
+            "role": "Хонанда",
+            "pin": "",
+            "data": {},
+            "school": "Биҳамдулло",
+            "grade": "9 \"Б\"",
+            "diary_data": {}
+        },
+        "kamol ": {
+            "name": "",
+            "role": "Волидайн",
+            "pin": "",
+            "data": {}
+        },
+        "Tohirova": {
+            "name": "Tohirova",
+            "role": "Омӯзгор",
+            "pin": "",
+            "data": {}
+        },
+        "некруз": {
+            "name": "некруз",
+            "role": "Хонанда",
+            "pin": "некруз",
+            "diary_data": {}
+        },
+        "Навбахор": {
+            "name": "Навбахор",
+            "role": "Хонанда",
+            "pin": "Навбахор",
+            "diary_data": {}
+        },
+        "НавбахоР": {
+            "name": "НавбахоР",
+            "role": "Волидайн",
+            "pin": "НавбахоР",
+            "diary_data": {}
+        },
+        "Nekruz": {
+            "name": "Nekuz",
+            "role": "Хонанда",
+            "pin": "2010",
+            "diary_data": {},
+            "school": "Nekruz",
+            "grade": "9 \"Б\""
+        }
+    },
+    "journals": {
+        "Математика": {
+            "columns": [
+                "Ному Насаб",
+                "12.05",
+                "13.05",
+                "14.05",
+                "15.05",
+                "16.05",
+                "17.05",
+                "18.05",
+                "19.05",
+                "20.05",
+                "21.05"
+            ],
+            "data": [
+                [
+                    "Номи хонанда...",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "некруз",
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN
+                ],
+                [
+                    "часур",
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN,
+                    NaN
+                ],
+                [
+                    "Bihamdullo",
+                    "9",
+                    "8",
+                    "7",
+                    "9",
+                    "10",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            ]
+        }
+    },
+    "videos": [
+        {
+            "target": "",
+            "date": "12.05.2026 10:47",
+            "filename": "Хусусиятҳои шифобахшии Райҳон.mp4"
+        },
+        {
+            "target": "kamol",
+            "date": "12.05.2026 10:47",
+            "filename": "Хусусиятҳои шифобахшии Райҳон.mp4"
+        },
+        {
+            "target": "kamol",
+            "date": "12.05.2026 10:47",
+            "filename": "Хусусиятҳои шифобахшии Райҳон.mp4"
+        },
+        {
+            "target": "kamol",
+            "date": "12.05.2026 10:47",
+            "filename": "Хусусиятҳои шифобахшии Райҳон.mp4"
+        },
+        {
+            "target": "kamol",
+            "date": "12.05.2026 10:47",
+            "filename": "Хусусиятҳои шифобахшии Райҳон.mp4"
+        },
+        {
+            "target": "kamol",
+            "date": "12.05.2026 10:47",
+            "filename": "Хусусиятҳои шифобахшии Райҳон.mp4"
+        },
+        {
+            "target": "kamol",
+            "date": "12.05.2026 10:47",
+            "filename": "Хусусиятҳои шифобахшии Райҳон.mp4"
+        },
+        {
+            "target": "kamol ",
+            "date": "14.05.2026 10:59",
+            "teacher": "Tohirova",
+            "filename": "Хусусиятҳои шифобахшии Райҳон.mp4"
+        },
+        {
+            "target": "kamol ",
+            "date": "14.05.2026 10:59",
+            "teacher": "Tohirova",
+            "filename": "Хусусиятҳои шифобахшии Райҳон.mp4"
+        },
+        {
+            "target": "kamol ",
+            "date": "14.05.2026 10:59",
+            "teacher": "Tohirova",
+            "filename": "Хусусиятҳои шифобахшии Райҳон.mp4"
+        },
+        {
+            "target": "kamol ",
+            "date": "14.05.2026 12:11",
+            "teacher": "Tohirova",
+            "filename": "Суть алгебры за 120 секунд __ Vital Math (1080p)_1777523428607.mp4",
+            "filepath": "videos\\Суть алгебры за 120 секунд __ Vital Math (1080p)_1777523428607.mp4"
+        },
+        {
+            "target": "Bihamdullo",
+            "date": "14.05.2026 13:09",
+            "teacher": "Tohirova",
+            "filename": "InShot_20260425_011221810.mp4",
+            "filepath": "videos\\InShot_20260425_011221810.mp4"
+        },
+        {
+            "target": "kamol ",
+            "date": "14.05.2026 13:10",
+            "teacher": "Tohirova",
+            "filename": "InShot_20260425_011221810.mp4",
+            "filepath": "videos\\InShot_20260425_011221810.mp4"
+        },
+        {
+            "target": "kamol ",
+            "date": "14.05.2026 13:10",
+            "teacher": "Tohirova",
+            "filename": "InShot_20260425_011221810.mp4",
+            "filepath": "videos\\InShot_20260425_011221810.mp4"
+        },
+        {
+            "target": "kamol ",
+            "date": "14.05.2026 13:10",
+            "teacher": "Tohirova",
+            "filename": "InShot_20260425_011221810.mp4",
+            "filepath": "videos\\InShot_20260425_011221810.mp4"
+        },
+        {
+            "target": "Навбахор",
+            "date": "14.05.2026 14:14",
+            "teacher": "Tohirova",
+            "filename": "InShot_20260425_011221810.mp4",
+            "filepath": "videos\\InShot_20260425_011221810.mp4"
+        }
+    ],
+    "student_diaries": {
+        "Bihamdullo": {
+            "quarters": [
+                {
+                    "Фан": "fkut,hf",
+                    "I-чоряк": "6",
+                    "II-чоряк": "",
+                    "III-чоряк": "",
+                    "IV-чоряк": "",
+                    "Солона": ""
+                },
+                {
+                    "Фан": "",
+                    "I-чоряк": "",
+                    "II-чоряк": "",
+                    "III-чоряк": "",
+                    "IV-чоряк": "",
+                    "Солона": ""
+                },
+                {
+                    "Фан": "",
+                    "I-чоряк": "",
+                    "II-чоряк": "",
+                    "III-чоряк": "",
+                    "IV-чоряк": "",
+                    "Солона": ""
+                },
+                {
+                    "Фан": "",
+                    "I-чоряк": "",
+                    "II-чоряк": "",
+                    "III-чоряк": "",
+                    "IV-чоряк": "",
+                    "Солона": ""
+                },
+                {
+                    "Фан": "",
+                    "I-чоряк": "",
+                    "II-чоряк": "",
+                    "III-чоряк": "",
+                    "IV-чоряк": "",
+                    "Солона": ""
+                }
+            ]
+        }
+    },
+    "messages": [
+        {
+            "date": "14.05.2026 12:36",
+            "from_teacher": "Tohirova",
+            "to_parent": "kamol ",
+            "student_name": "Boboev",
+            "grades": [
+                {
+                    "Сана": "13.05",
+                    "Фан": "Математика",
+                    "Баҳо": "8"
+                },
+                {
+                    "Сана": "14.05",
+                    "Фан": "Математика",
+                    "Баҳо": "7"
+                },
+                {
+                    "Сана": "15.05",
+                    "Фан": "Математика",
+                    "Баҳо": "9"
+                },
+                {
+                    "Сана": "16.05",
+                    "Фан": "Математика",
+                    "Баҳо": "10"
+                }
+            ]
+        },
+        {
+            "date": "14.05.2026 13:18",
+            "from_teacher": "Tohirova",
+            "to_parent": "НавбахоР",
+            "student_name": "Boboev",
+            "grades": [
+                {
+                    "Сана": "13.05",
+                    "Фан": "Математика",
+                    "Баҳо": "8"
+                },
+                {
+                    "Сана": "14.05",
+                    "Фан": "Математика",
+                    "Баҳо": "7"
+                },
+                {
+                    "Сана": "15.05",
+                    "Фан": "Математика",
+                    "Баҳо": "9"
+                },
+                {
+                    "Сана": "16.05",
+                    "Фан": "Математика",
+                    "Баҳо": "10"
+                }
+            ]
+        }
+    ],
+    "chats": [
+        {
+            "from": "Bihamdullo",
+            "to": "Tohirova",
+            "name": "Boboev",
+            "text": "салом малима имруз суботникми",
+            "time": "14.05.2026 10:37"
+        },
+        {
+            "from": "Bihamdullo",
+            "to": "Tohirova",
+            "name": "Boboev",
+            "text": "салом малима имруз суботникми",
+            "time": "14.05.2026 10:37"
+        },
+        {
+            "from": "kamol ",
+            "to": "Tohirova",
+            "name": "",
+            "text": "cfkjv vfkbvf",
+            "time": "14.05.2026 10:57"
+        },
+        {
+            "from": "Tohirova",
+            "to": "kamol ",
+            "name": "Tohirova",
+            "text": "jojojpjoj",
+            "time": "14.05.2026 11:02"
+        },
+        {
+            "from": "kamol ",
+            "to": "Bihamdullo",
+            "text": "ҳа мешад",
+            "time": "12:12"
+        },
+        {
+            "from": "kamol ",
+            "to": "Bihamdullo",
+            "text": "тез биё",
+            "time": "12:12"
+        },
+        {
+            "from": "Bihamdullo",
+            "to": "Tohirova",
+            "text": "ало малима ",
+            "time": "12:13"
+        },
+        {
+            "from": "Tohirova",
+            "to": "Bihamdullo",
+            "text": "ха тез биё",
+            "time": "12:38"
+        },
+        {
+            "from": "Tohirova",
+            "to": "Bihamdullo",
+            "text": "тез тез харакат кун",
+            "time": "12:38"
+        },
+        {
+            "from": "Nekruz",
+            "to": "Bihamdullo",
+            "text": "САЛОМ",
+            "time": "14:11"
+        }
+    ],
+    "contacts": {
+        "Bihamdullo": [
+            "Tohirova",
+            "kamol ",
+            "Nekruz"
+        ],
+        "Tohirova": [
+            "Bihamdullo",
+            "kamol "
+        ],
+        "kamol ": [
+            "Bihamdullo",
+            "Tohirova"
+        ],
+        "НавбахоР": [
+            "Tohirova",
+            "Bihamdullo"
+        ],
+        "Nekruz": [
+            "Bihamdullo"
+        ]
+    }
+}
